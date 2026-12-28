@@ -1,0 +1,13 @@
+.profile__info {
+  flex:1;
+  min-width:0;
+  margin:0 24px 0 30px;
+}
+
+@media screen and (max-width: 600px) {
+  .profile__info {
+    flex:none;
+    width:100%;
+    margin:32px 0 0;
+  }
+}
