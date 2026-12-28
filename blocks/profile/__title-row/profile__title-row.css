@@ -1,0 +1,10 @@
+.profile__title-row {
+  display:flex;
+  align-items:center;
+}
+
+@media screen and (max-width: 600px) {
+  .profile__title-row {
+    justify-content:center;
+  }
+}
