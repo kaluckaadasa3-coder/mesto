@@ -1,0 +1,25 @@
+.popup__close-button {
+  position:absolute;
+  top:-40px;
+  right:-40px;
+  width:32px;
+  height:32px;
+  padding:0;
+  border:none;
+  background:url(../../../images/close.svg) center / contain no-repeat;
+  cursor:pointer;
+  transition:opacity .3s;
+}
+
+@media screen and (max-width: 600px) {
+  .popup__close-button {
+    top:-36px;
+    right:0;
+    width:22px;
+    height:22px;
+  }
+}
+
+.popup__close-button:hover {
+  opacity:.6;
+}

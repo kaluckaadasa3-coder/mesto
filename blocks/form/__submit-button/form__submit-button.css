@@ -1,0 +1,24 @@
+.form__submit-button {
+  height:50px;
+  margin-top:18px;
+  border:none;
+  border-radius:2px;
+  background-color:#000;
+  color:#fff;
+  font-family:inherit;
+  font-size:18px;
+  cursor:pointer;
+  transition:opacity .3s;
+}
+
+@media screen and (max-width: 600px) {
+  .form__submit-button {
+    height:46px;
+    margin-top:0;
+    font-size:14px;
+  }
+}
+
+.form__submit-button:hover {
+  opacity:.8;
+}
