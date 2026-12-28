@@ -2,7 +2,7 @@
 
 Адаптивная страница с профилем пользователя и карточками мест (лабораторная работа №11).
 
-**GitHub Pages:** https://USERNAME.github.io/mesto/
+**GitHub Pages:** https://kaluckaadasa3-coder.github.io/mesto/
 
 ## Что сделано
 
