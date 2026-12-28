@@ -1,5 +1,5 @@
 .form__submit-button {
-  height:50px;
+  min-height:50px;
   margin-top:18px;
   border:none;
   border-radius:2px;
@@ -13,7 +13,7 @@
 
 @media screen and (max-width: 600px) {
   .form__submit-button {
-    height:46px;
+    min-height:46px;
     margin-top:0;
     font-size:14px;
   }
